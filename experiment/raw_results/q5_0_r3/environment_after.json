@@ -1,0 +1,41 @@
+{
+  "utc": "2026-12-07T18:46:56Z",
+  "python": "3.12.16",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "hardware": {
+    "returncode": 0,
+    "stdout": "8589934592\nMac14,2\nApple M2",
+    "stderr": ""
+  },
+  "macos": {
+    "returncode": 0,
+    "stdout": "ProductName:\t\tmacOS\nProductVersion:\t\t26.6.2\nBuildVersion:\t\t25G83",
+    "stderr": ""
+  },
+  "swap": {
+    "returncode": 0,
+    "stdout": "vm.swapusage: total = 6144.00M  used = 4789.19M  free = 1354.81M  (encrypted)",
+    "stderr": ""
+  },
+  "vm_stat": {
+    "returncode": 0,
+    "stdout": "Mach Virtual Memory Statistics: (page size of 16384 bytes)\nPages free:                                   116443.\nPages active:                                  88035.\nPages inactive:                                87254.\nPages speculative:                               263.\nPages throttled:                                   0.\nPages wired down:                             113678.\nPages purgeable:                                1164.\n\"Translation faults\":                     6709167550.\nPages copy-on-write:                        95542122.\nPages zero filled:                        6697346352.\nPages reactivated:                        1681903081.\nPages purged:                              142374688.\nFile-backed pages:                             57004.\nAnonymous pages:                              118548.\nPages stored in compressor:                  1255707.\nPages occupied by compressor:                  81745.\nDecompressions:                           1567519672.\nCompressions:                             1907022626.\nPageins:                                   326504253.\nPageouts:                                    8348575.\nSwapins:                                    12942644.\nSwapouts:                                   16237516.",
+    "stderr": ""
+  },
+  "power": {
+    "returncode": 0,
+    "stdout": "Now drawing from 'Battery Power'\n -InternalBattery-0 (id=37027939)\t25%; discharging; 0:32 remaining present: true",
+    "stderr": ""
+  },
+  "thermal": {
+    "returncode": 0,
+    "stdout": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+    "stderr": ""
+  },
+  "source_commit": {
+    "returncode": 0,
+    "stdout": "4979e04f5dcaccb36057e059bbaed8a2f5288315",
+    "stderr": ""
+  },
+  "free_disk_bytes": 13850312704
+}

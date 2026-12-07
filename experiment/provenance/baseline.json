@@ -1,0 +1,19 @@
+{
+  "url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-large-v3.bin",
+  "bytes": 3095033483,
+  "sha256": "64d182b440b98d5203c4f9bd541544d84c605196c4f7b845dfa11fb23594d1e2",
+  "header": [
+    1734831468,
+    51866,
+    1500,
+    1280,
+    20,
+    32,
+    448,
+    1280,
+    20,
+    32,
+    128,
+    1
+  ]
+}

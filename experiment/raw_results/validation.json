@@ -1,0 +1,9 @@
+{
+  "completed_runs": 6,
+  "verified_predictions_including_warmup": 150,
+  "independent_word_edit_distance_check": true,
+  "same_manifest_all_runs": true,
+  "metal_backend_confirmed_all_runs": true,
+  "docx_source_links_verified": 7,
+  "rendered_pages": 6
+}

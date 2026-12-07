@@ -1,0 +1,88 @@
+{
+  "variants": [
+    {
+      "variant": "fp16",
+      "clips": 24,
+      "audio_seconds": 255.6,
+      "reference_words": 424,
+      "wer": 0.05188679245283019,
+      "wer_runs": [
+        0.05188679245283019,
+        0.05188679245283019,
+        0.05188679245283019
+      ],
+      "cer": 0.010744435917114352,
+      "cer_runs": [
+        0.010744435917114352,
+        0.010744435917114352,
+        0.010744435917114352
+      ],
+      "processing_seconds_runs": [
+        64.76782320742495,
+        65.99088421300985,
+        102.45088483206928
+      ],
+      "processing_seconds_median": 65.99088421300985,
+      "rtf_median": 0.258180298172965,
+      "peak_rss_bytes_runs": [
+        3230236672,
+        3330342912,
+        3576381440
+      ],
+      "peak_rss_bytes_median": 3330342912,
+      "model_bytes": 3095033483,
+      "predictions_identical_across_repeats": true,
+      "wall_seconds_including_load_warmup_io": [
+        81.22494499990717,
+        72.85753266699612,
+        109.77896575001068
+      ]
+    },
+    {
+      "variant": "q5_0",
+      "clips": 24,
+      "audio_seconds": 255.6,
+      "reference_words": 424,
+      "wer": 0.049528301886792456,
+      "wer_runs": [
+        0.049528301886792456,
+        0.049528301886792456,
+        0.049528301886792456
+      ],
+      "cer": 0.010360706062931695,
+      "cer_runs": [
+        0.010360706062931695,
+        0.010360706062931695,
+        0.010360706062931695
+      ],
+      "processing_seconds_runs": [
+        63.59075554320589,
+        63.811661125859246,
+        90.53131170803681
+      ],
+      "processing_seconds_median": 63.811661125859246,
+      "rtf_median": 0.2496543862514055,
+      "peak_rss_bytes_runs": [
+        1565229056,
+        1555873792,
+        1559199744
+      ],
+      "peak_rss_bytes_median": 1559199744,
+      "model_bytes": 1081140203,
+      "predictions_identical_across_repeats": true,
+      "wall_seconds_including_load_warmup_io": [
+        67.72939479188062,
+        67.22881308291107,
+        94.31094145891257
+      ]
+    }
+  ],
+  "speedup": 1.0341508597128102,
+  "size_reduction_percent": 65.06854581902435,
+  "wer_delta_percentage_points": -0.23584905660377353,
+  "wer_delta_paired_bootstrap_95pct_pp": [
+    -0.9950248756218906,
+    0.5249343832020997
+  ],
+  "bootstrap_note": "5000 paired resamples, seed 42, first repetition; convenience sample, not population guarantee"
+}

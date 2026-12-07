@@ -1,0 +1,27 @@
+{
+  "model": "large-v3",
+  "whisper_cpp_tag": "v1.8.2",
+  "whisper_cpp_commit": "4979e04f5dcaccb36057e059bbaed8a2f5288315",
+  "model_revision": "5359861c739e955e79d9a303bcbc70fb988958b1",
+  "dataset_revision": "fe329515c501b7c6c659cb209658044da1c1a831",
+  "dataset": "google/fleurs",
+  "language": "ru_ru",
+  "split": "test",
+  "evaluation_clips": 24,
+  "warmup_clips": 1,
+  "min_seconds": 3,
+  "max_seconds": 25,
+  "quantization": "q5_0",
+  "threads": 4,
+  "repetitions": 3,
+  "cooldown_seconds": 15,
+  "run_order": [
+    "fp16",
+    "q5_0",
+    "q5_0",
+    "fp16",
+    "fp16",
+    "q5_0"
+  ],
+  "selection": "First eligible archive members with distinct sentence IDs; first is warmup only, next 24 are evaluation. Frozen before inference."
+}

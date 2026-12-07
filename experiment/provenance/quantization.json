@@ -1,0 +1,17 @@
+{
+  "method": "PTQ weight-only Q5_0",
+  "block_weights": 32,
+  "block_bytes": 22,
+  "calibration": null,
+  "training": false,
+  "command": [
+    "/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/vendor/whisper.cpp/build/bin/quantize",
+    "/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/models/ggml-large-v3.bin",
+    "/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/models/ggml-large-v3-q5_0.part",
+    "q5_0"
+  ],
+  "seconds": 6.404120958875865,
+  "bytes": 1081140203,
+  "sha256": "d75795ecff3f83b5faa89d1900604ad8c780abd5739fae406de19f23ecd98ad1",
+  "source_sha256": "64d182b440b98d5203c4f9bd541544d84c605196c4f7b845dfa11fb23594d1e2"
+}

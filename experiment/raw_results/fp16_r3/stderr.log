@@ -1,0 +1,233 @@
+whisper_init_from_file_with_params_no_state: loading model from '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/models/ggml-large-v3.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+ggml_metal_library_init: using embedded metal library
+ggml_metal_library_init: loaded in 0.027 sec
+ggml_metal_device_init: GPU name:   Apple M2
+ggml_metal_device_init: GPU family: MTLGPUFamilyApple8  (1008)
+ggml_metal_device_init: GPU family: MTLGPUFamilyCommon3 (3003)
+ggml_metal_device_init: GPU family: MTLGPUFamilyMetal4  (5002)
+ggml_metal_device_init: simdgroup reduction   = true
+ggml_metal_device_init: simdgroup matrix mul. = true
+ggml_metal_device_init: has unified memory    = true
+ggml_metal_device_init: has bfloat            = true
+ggml_metal_device_init: use residency sets    = true
+ggml_metal_device_init: use shared buffers    = true
+ggml_metal_device_init: recommendedMaxWorkingSetSize  =  5726.63 MB
+whisper_init_with_params_no_state: devices    = 3
+whisper_init_with_params_no_state: backends   = 3
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 32
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:        Metal total size =  3094.36 MB
+whisper_model_load: model size    = 3094.36 MB
+whisper_backend_init_gpu: using Metal backend
+ggml_metal_init: allocating
+ggml_metal_init: found device: Apple M2
+ggml_metal_init: picking default device: Apple M2
+ggml_metal_init: use bfloat         = true
+ggml_metal_init: use fusion         = true
+ggml_metal_init: use concurrency    = true
+ggml_metal_init: use graph optimize = true
+whisper_backend_init: using BLAS backend
+whisper_init_state: kv self size  =   83.89 MB
+whisper_init_state: kv cross size =  251.66 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   37.69 MB
+whisper_init_state: compute buffer (encode) =   55.35 MB
+whisper_init_state: compute buffer (cross)  =   24.63 MB
+whisper_init_state: compute buffer (decode) =  100.04 MB
+
+system_info: n_threads = 4 / 8 | WHISPER : COREML = 0 | OPENVINO = 0 | Metal : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+main: processing '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/data/audio/000_10000611681338527501.wav' (270720 samples, 16.9 sec), 4 threads, 1 processors, 1 beams + best of 1, lang = ru, task = transcribe, timestamps = 0 ...
+
+output_json: saving output to '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/results/fp16_r3/clip_000.json'
+
+system_info: n_threads = 4 / 8 | WHISPER : COREML = 0 | OPENVINO = 0 | Metal : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+main: processing '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/data/audio/001_10002861505982796062.wav' (184320 samples, 11.5 sec), 4 threads, 1 processors, 1 beams + best of 1, lang = ru, task = transcribe, timestamps = 0 ...
+
+output_json: saving output to '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/results/fp16_r3/clip_001.json'
+
+system_info: n_threads = 4 / 8 | WHISPER : COREML = 0 | OPENVINO = 0 | Metal : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+main: processing '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/data/audio/002_10008070632189747443.wav' (138240 samples, 8.6 sec), 4 threads, 1 processors, 1 beams + best of 1, lang = ru, task = transcribe, timestamps = 0 ...
+
+output_json: saving output to '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/results/fp16_r3/clip_002.json'
+
+system_info: n_threads = 4 / 8 | WHISPER : COREML = 0 | OPENVINO = 0 | Metal : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+main: processing '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/data/audio/003_10011799110630615565.wav' (126720 samples, 7.9 sec), 4 threads, 1 processors, 1 beams + best of 1, lang = ru, task = transcribe, timestamps = 0 ...
+
+output_json: saving output to '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/results/fp16_r3/clip_003.json'
+
+system_info: n_threads = 4 / 8 | WHISPER : COREML = 0 | OPENVINO = 0 | Metal : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+main: processing '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/data/audio/004_10015465823387918619.wav' (311040 samples, 19.4 sec), 4 threads, 1 processors, 1 beams + best of 1, lang = ru, task = transcribe, timestamps = 0 ...
+
+output_json: saving output to '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/results/fp16_r3/clip_004.json'
+
+system_info: n_threads = 4 / 8 | WHISPER : COREML = 0 | OPENVINO = 0 | Metal : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+main: processing '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/data/audio/005_10021068571959461962.wav' (167040 samples, 10.4 sec), 4 threads, 1 processors, 1 beams + best of 1, lang = ru, task = transcribe, timestamps = 0 ...
+
+output_json: saving output to '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/results/fp16_r3/clip_005.json'
+
+system_info: n_threads = 4 / 8 | WHISPER : COREML = 0 | OPENVINO = 0 | Metal : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+main: processing '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/data/audio/006_10024935581249406669.wav' (115200 samples, 7.2 sec), 4 threads, 1 processors, 1 beams + best of 1, lang = ru, task = transcribe, timestamps = 0 ...
+
+output_json: saving output to '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/results/fp16_r3/clip_006.json'
+
+system_info: n_threads = 4 / 8 | WHISPER : COREML = 0 | OPENVINO = 0 | Metal : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+main: processing '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/data/audio/007_10040813106556859083.wav' (184320 samples, 11.5 sec), 4 threads, 1 processors, 1 beams + best of 1, lang = ru, task = transcribe, timestamps = 0 ...
+
+output_json: saving output to '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/results/fp16_r3/clip_007.json'
+
+system_info: n_threads = 4 / 8 | WHISPER : COREML = 0 | OPENVINO = 0 | Metal : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+main: processing '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/data/audio/008_10042408394614123272.wav' (95040 samples, 5.9 sec), 4 threads, 1 processors, 1 beams + best of 1, lang = ru, task = transcribe, timestamps = 0 ...
+
+output_json: saving output to '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/results/fp16_r3/clip_008.json'
+
+system_info: n_threads = 4 / 8 | WHISPER : COREML = 0 | OPENVINO = 0 | Metal : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+main: processing '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/data/audio/009_10065691302010639580.wav' (241920 samples, 15.1 sec), 4 threads, 1 processors, 1 beams + best of 1, lang = ru, task = transcribe, timestamps = 0 ...
+
+output_json: saving output to '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/results/fp16_r3/clip_009.json'
+
+system_info: n_threads = 4 / 8 | WHISPER : COREML = 0 | OPENVINO = 0 | Metal : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+main: processing '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/data/audio/010_10088495134879972122.wav' (261120 samples, 16.3 sec), 4 threads, 1 processors, 1 beams + best of 1, lang = ru, task = transcribe, timestamps = 0 ...
+
+output_json: saving output to '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/results/fp16_r3/clip_010.json'
+
+system_info: n_threads = 4 / 8 | WHISPER : COREML = 0 | OPENVINO = 0 | Metal : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+main: processing '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/data/audio/011_10098401296465388159.wav' (126720 samples, 7.9 sec), 4 threads, 1 processors, 1 beams + best of 1, lang = ru, task = transcribe, timestamps = 0 ...
+
+output_json: saving output to '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/results/fp16_r3/clip_011.json'
+
+system_info: n_threads = 4 / 8 | WHISPER : COREML = 0 | OPENVINO = 0 | Metal : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+main: processing '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/data/audio/012_10128565049419377161.wav' (146880 samples, 9.2 sec), 4 threads, 1 processors, 1 beams + best of 1, lang = ru, task = transcribe, timestamps = 0 ...
+
+output_json: saving output to '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/results/fp16_r3/clip_012.json'
+
+system_info: n_threads = 4 / 8 | WHISPER : COREML = 0 | OPENVINO = 0 | Metal : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+main: processing '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/data/audio/013_10171517466248249697.wav' (189120 samples, 11.8 sec), 4 threads, 1 processors, 1 beams + best of 1, lang = ru, task = transcribe, timestamps = 0 ...
+
+output_json: saving output to '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/results/fp16_r3/clip_013.json'
+
+system_info: n_threads = 4 / 8 | WHISPER : COREML = 0 | OPENVINO = 0 | Metal : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+main: processing '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/data/audio/014_10188941853627582181.wav' (188160 samples, 11.8 sec), 4 threads, 1 processors, 1 beams + best of 1, lang = ru, task = transcribe, timestamps = 0 ...
+
+output_json: saving output to '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/results/fp16_r3/clip_014.json'
+
+system_info: n_threads = 4 / 8 | WHISPER : COREML = 0 | OPENVINO = 0 | Metal : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+main: processing '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/data/audio/015_10203706952618084109.wav' (132480 samples, 8.3 sec), 4 threads, 1 processors, 1 beams + best of 1, lang = ru, task = transcribe, timestamps = 0 ...
+
+output_json: saving output to '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/results/fp16_r3/clip_015.json'
+
+system_info: n_threads = 4 / 8 | WHISPER : COREML = 0 | OPENVINO = 0 | Metal : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+main: processing '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/data/audio/016_10218496378622054093.wav' (133440 samples, 8.3 sec), 4 threads, 1 processors, 1 beams + best of 1, lang = ru, task = transcribe, timestamps = 0 ...
+
+output_json: saving output to '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/results/fp16_r3/clip_016.json'
+
+system_info: n_threads = 4 / 8 | WHISPER : COREML = 0 | OPENVINO = 0 | Metal : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+main: processing '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/data/audio/017_10235885686555015984.wav' (186240 samples, 11.6 sec), 4 threads, 1 processors, 1 beams + best of 1, lang = ru, task = transcribe, timestamps = 0 ...
+
+output_json: saving output to '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/results/fp16_r3/clip_017.json'
+
+system_info: n_threads = 4 / 8 | WHISPER : COREML = 0 | OPENVINO = 0 | Metal : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+main: processing '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/data/audio/018_10236500060910266583.wav' (181440 samples, 11.3 sec), 4 threads, 1 processors, 1 beams + best of 1, lang = ru, task = transcribe, timestamps = 0 ...
+
+output_json: saving output to '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/results/fp16_r3/clip_018.json'
+
+system_info: n_threads = 4 / 8 | WHISPER : COREML = 0 | OPENVINO = 0 | Metal : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+main: processing '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/data/audio/019_10270509144878549012.wav' (142080 samples, 8.9 sec), 4 threads, 1 processors, 1 beams + best of 1, lang = ru, task = transcribe, timestamps = 0 ...
+
+output_json: saving output to '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/results/fp16_r3/clip_019.json'
+
+system_info: n_threads = 4 / 8 | WHISPER : COREML = 0 | OPENVINO = 0 | Metal : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+main: processing '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/data/audio/020_1027147027471254370.wav' (155520 samples, 9.7 sec), 4 threads, 1 processors, 1 beams + best of 1, lang = ru, task = transcribe, timestamps = 0 ...
+
+output_json: saving output to '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/results/fp16_r3/clip_020.json'
+
+system_info: n_threads = 4 / 8 | WHISPER : COREML = 0 | OPENVINO = 0 | Metal : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+main: processing '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/data/audio/021_10276863687632229120.wav' (120960 samples, 7.6 sec), 4 threads, 1 processors, 1 beams + best of 1, lang = ru, task = transcribe, timestamps = 0 ...
+
+output_json: saving output to '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/results/fp16_r3/clip_021.json'
+
+system_info: n_threads = 4 / 8 | WHISPER : COREML = 0 | OPENVINO = 0 | Metal : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+main: processing '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/data/audio/022_10287982794225042645.wav' (279360 samples, 17.5 sec), 4 threads, 1 processors, 1 beams + best of 1, lang = ru, task = transcribe, timestamps = 0 ...
+
+output_json: saving output to '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/results/fp16_r3/clip_022.json'
+
+system_info: n_threads = 4 / 8 | WHISPER : COREML = 0 | OPENVINO = 0 | Metal : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+main: processing '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/data/audio/023_1030565507112045178.wav' (153600 samples, 9.6 sec), 4 threads, 1 processors, 1 beams + best of 1, lang = ru, task = transcribe, timestamps = 0 ...
+
+output_json: saving output to '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/results/fp16_r3/clip_023.json'
+
+system_info: n_threads = 4 / 8 | WHISPER : COREML = 0 | OPENVINO = 0 | Metal : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+main: processing '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/data/audio/024_10312175978910673333.wav' (128640 samples, 8.0 sec), 4 threads, 1 processors, 1 beams + best of 1, lang = ru, task = transcribe, timestamps = 0 ...
+
+output_json: saving output to '/Users/sevaersch/Desktop/academic_weapon/distillation/hw2/results/fp16_r3/clip_024.json'
+
+whisper_print_timings:     load time =  2294.41 ms
+whisper_print_timings:     fallbacks =   0 p /   0 h
+whisper_print_timings:      mel time =   352.51 ms
+whisper_print_timings:   sample time =   525.23 ms /     1 runs (   525.23 ms per run)
+whisper_print_timings:   encode time = 67973.41 ms /    25 runs (  2718.94 ms per run)
+whisper_print_timings:   decode time = 35806.88 ms /  1058 runs (    33.84 ms per run)
+whisper_print_timings:   batchd time =  1252.60 ms /   100 runs (    12.53 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time = 109551.58 ms
+ggml_metal_free: deallocating
+      109.72 real         3.44 user         4.59 sys
+          3576381440  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              318147  page reclaims
+                1355  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 456  voluntary context switches
+               59947  involuntary context switches
+         49896650875  instructions retired
+         22103887439  cycles elapsed
+          3631484144  peak memory footprint
